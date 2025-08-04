@@ -1,21 +1,24 @@
-Create an interactive dice roller app - Solution Code
-=======================================
+Criar um aplicativo de rolagem de dados interativo - 
 
-Solution code for the Android Basics with Compose: Create an interactive dice roller app.
+Código da Solução=======================================
 
-Introduction
-------------
-In this codelab, you will build out the Dice Roller app from start to finish using Compose.
+Código da solução para o Android Basics com Compose: 
 
-Pre-requisites
---------------
+Crie um aplicativo de rolagem de dados interativo.
 
-You need to know:
-- How to create a new project in Android Studio
-- How to build a basic layout with Compose.
-- How to write control flow statements (if / else, when statements).
+Introdução------------
 
-Getting Started
----------------
+Neste codelab, você desenvolverá o aplicativo Rolador de Dados do início ao fim usando Compose.
 
-1. Download and run the app.
+Pré-requisitos--------------
+
+Você precisa saber:
+
+Como criar um novo projeto no Android Studio- 
+Como construir um layout básico com Compose.
+Como escrever instruções de controle de fluxo (if / else, instruções when).
+
+Começando---------------
+1. Baixe e execute o aplicativo.
+
+ <img width="1354" height="716" alt="image" src="https://github.com/user-attachments/assets/5409d94d-a096-49ea-82fe-01db8d617571" />
